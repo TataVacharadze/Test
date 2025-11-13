@@ -1,0 +1,31 @@
+.ზრდასრული{
+    background-color: green;
+}
+.არასრულწლოვანი{
+    background-color: red;
+}
+.mytable thead tr th{
+    border:2px solid blue
+    border radius 10px
+}
+.mytable tbody tr td{
+    border:2px solid blue
+    border radious 10px;
+}
+.mytable{
+    width: 50%;
+    height: 50vh
+    border 1px solid blue;
+    border: radious 10px;
+    border-collapse: collapse
+}
+.display{
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    font-size: 100px;
+    font-weight: lighter;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-decoration: underline;
+}

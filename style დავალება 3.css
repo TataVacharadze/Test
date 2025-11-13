@@ -1,0 +1,84 @@
+.სათაური{
+    text-align: center;
+    text-decoration: underline;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 1000;
+    font-style: italic;
+}
+.ლინკზე-გადასასვლელი-კომენტარი{
+    display: block;
+    margin: auto;
+    text-align: center;
+    text-decoration: underline;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    font-style: italic;
+    padding: 10px 20px;
+}
+.my-thead th{
+    border: 3px solid green;        
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+
+}
+.my-tbody td{
+    border: 3px solid green;        
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px; 
+}
+.my-table{
+    border: 3px solid green;        
+    border-radius: 10px;
+    border-collapse:collapse;
+    margin: 0 auto;
+}
+.photo1{
+    margin-right: 75px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+.photo2{
+    margin-right: 75px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+.photo3{
+    margin-right: 75px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+.link{
+    display: block;
+    text-align: center;
+}
+.empty{
+    width: 100%;
+    border: 2px solid black;
+}
+.container1{
+    width: 200px;
+    height:200px;
+    border: 2 solid red;
+    background-color: green;
+    margin: auto;
+}
+.container2{
+    width: 100px;
+    height:100px;
+    border: 2 solid red;
+    background-color: blue;
+    margin: auto;
+}
+.container3{
+    width: 50px;
+    height:50px;
+    border: 2 solid red;
+    background-color: yellow;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    margin: auto;
+}    

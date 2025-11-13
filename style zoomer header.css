@@ -1,0 +1,15 @@
+body{
+    margin: 0;
+}
+.top_header_container{
+    width: 100%;
+    height: 55px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center_top_header_container{
+    width: 80%;
+    height: 100%;
+}
